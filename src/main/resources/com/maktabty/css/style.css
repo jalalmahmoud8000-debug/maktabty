@@ -1,0 +1,8 @@
+.root { -fx-base: #141414; -fx-background-color: #10131a; -fx-font-family: "Segoe UI"; }
+.table-view { -fx-background-color: #161b22; -fx-table-cell-border-color: transparent; }
+.table-view .column-header-background { -fx-background-color: #1f2630; }
+.table-row-cell { -fx-background-color: #161b22; -fx-text-background-color: #e5e7eb; }
+.button { -fx-background-color: linear-gradient(#2f81f7,#1f6feb); -fx-text-fill: white; -fx-background-radius: 8; }
+.button:hover { -fx-background-color: linear-gradient(#3b8cff,#2f81f7); }
+.text-field { -fx-background-color: #0d1117; -fx-text-fill: #e5e7eb; -fx-prompt-text-fill: #8b949e; }
+.toolbar { -fx-padding: 12; -fx-background-color: #0d1117; }

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.maktabty.controller.MainController" prefWidth="1100" prefHeight="700">
+    <top>
+        <HBox spacing="8" styleClass="toolbar" BorderPane.alignment="CENTER_LEFT">
+            <TextField fx:id="searchField" promptText="Search by title" onKeyReleased="#search"/>
+            <Button text="Add Book" onAction="#addBook"/>
+            <Button text="Edit Book" onAction="#editBook"/>
+            <Button text="Delete Book" onAction="#deleteBook"/>
+            <Button text="Manage Tags" onAction="#manageTags"/>
+            <Button text="Export CSV" onAction="#exportCsv"/>
+        </HBox>
+    </top>
+    <center>
+        <TableView fx:id="bookTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="titleCol" text="Title" prefWidth="280"/>
+                <TableColumn fx:id="totalCol" text="Total Pages" prefWidth="130"/>
+                <TableColumn fx:id="readCol" text="Pages Read" prefWidth="130"/>
+                <TableColumn fx:id="progressCol" text="Progress" prefWidth="130"/>
+                <TableColumn fx:id="tagsCol" text="Tags" prefWidth="350"/>
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>
